@@ -2,7 +2,6 @@
 
 This repository package is only for the `setup_snort.sh` tool.
 
-It is **not** for Trinetra project documentation.
 
 ## What this tool does
 
